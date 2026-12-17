@@ -1,29 +1,29 @@
 # IDEAPEDCODE
 
-**IDEAPEDCODE space for coding experiments and learning.**  
-*Covering Frontend, Backend, LLM/AI, and Web3.*  
+**Ruang IDEAPEDCODE untuk eksperimen coding dan belajar.**  
+*Mencakup Frontend, Backend, LLM/AI, dan Web3.*
 
-## Repository Highlights
-- **Frontend** → React, Next.js, modern UI/UX, Native UI
-- **Backend** → REST APIs, microservices, scalable systems
-- **LLM & AI** → OCR, NLP, Large Language Models, and automation
-- **Web3** → Smart contracts, dApps, blockchain
-- **Sandbox** → Learning starterpack, playgrounds & experiments
+## Sorotan Repository
+- **Frontend** → React, Next.js, UI/UX modern, Native UI
+- **Backend** → REST API, microservices, sistem yang skalabel
+- **LLM & AI** → OCR, NLP, Large Language Models, dan otomasi
+- **Web3** → Smart contract, dApp, blockchain
+- **Sandbox** → Starterpack belajar, playground & eksperimen
 
 ## Tech Stack
-- **Frontend** → React, Next.js, TailwindCSS, Vite  
-- **Backend** → Node.js, TypeScript, Rust, Golang 
-- **Data & Infra** → MongoDB, Redis, RabbitMQ, Docker  
-- **AI/LLM** → Python, LangChain, TFLite, Transformers  
-- **Web3** → Solidity, Hardhat, Ethers.js, Web3.js  
+- **Frontend** → React, Next.js, TailwindCSS, Vite
+- **Backend** → Node.js, TypeScript, Rust, Golang
+- **Data & Infra** → MongoDB, Redis, RabbitMQ, Docker
+- **AI/LLM** → Python, LangChain, TFLite, Transformers
+- **Web3** → Solidity, Hardhat, Ethers.js, Web3.js
 
-## Mission  
-Build, learn, and share code
-from **Frontend** to **Backend**,  
-bridging **AI (LLM)** and **Web3** into real-world apps.  
+## Misi
+Membangun, belajar, dan berbagi kode
+dari **Frontend** hingga **Backend**,
+menjembatani **AI (LLM)** dan **Web3** ke dalam aplikasi nyata.
 
-## Contributing  
-Pull requests and ideas are welcome. Let’s collaborate and grow together!  
+## Kontribusi
+Pull request dan ide sangat diterima. Ayo berkolaborasi dan berkembang bersama!
 
-## Contact  
+## Kontak
 - GitHub: [@ideapedyudi](https://github.com/ideapedyudi)
